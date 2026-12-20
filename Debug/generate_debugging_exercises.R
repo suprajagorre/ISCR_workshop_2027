@@ -3,7 +3,7 @@
 # Creates 6 standalone debugging exercise scripts in ~/ISCR_SZIH/debugging
 # ==============================================================================
 
-output_dir <- path.expand("~/ISCR_workshop2027/debug/debugging_handson_exercises")
+output_dir <- path.expand("~/debugging_handson_exercises")
 if (!dir.exists(output_dir)) {
   dir.create(output_dir, recursive = TRUE)
 }
@@ -26,7 +26,7 @@ library(pharmaverseadam)
 library(dplyr)
 library(ggplot2)
 
-source("~/ISCR_SZIH/functions.R")
+source("~/ISCR_workshop_2027/Debug/functions.R")
 
 build_baseline_plot <- function(data, parameter, output_name = NULL,
                                 width = 8, height = 6, dpi = 300) {
@@ -108,7 +108,8 @@ library(dplyr)
 library(ggplot2)
 library(pharmaverseadam)
 library(gt)
-source("~/ISCR_SZIH/functions.R")
+
+source("~/ISCR_workshop_2027/Debug/functions.R")
 
 # Writing function which return chart and table for baseline measurements
 build_baseline_tableplot <- function(data, parameter) {
@@ -191,6 +192,8 @@ library(ggplot2)
 library(rtables)
 library(pharmaverseadam)
 
+source("~/ISCR_workshop_2027/Debug/functions.R")
+
 plot_top_events <- function(data, top_n) {
   
   df <- data %>%
@@ -235,6 +238,8 @@ library(ggplot2)
 library(gt)
 library(rlang)
 library(pharmaverseadam)
+
+source("~/ISCR_workshop_2027/Debug/functions.R")
 
 ct_summarise <- function(data,
                          ...,
@@ -380,7 +385,9 @@ rm(list = ls())
 library(dplyr)
 library(ggplot2)
 library(pharmaverseadam)
-source("~/ISCR_SZIH/functions.R")
+
+source("~/ISCR_workshop_2027/Debug/functions.R")
+
 plot_top_events<- function(data, top_n = 5) {
   
   adae <- data %>%
@@ -438,6 +445,8 @@ library(ggplot2)
 library(gt)
 library(rlang)
 library(pharmaverseadam)
+
+source("~/ISCR_workshop_2027/Debug/functions.R")
 
 ct_summarise <- function(data,
                          ...,
