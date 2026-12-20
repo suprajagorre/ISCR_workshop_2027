@@ -19,7 +19,7 @@ scripts <- list(
 # Step 3 : Read the error message try to fix it
 # Step 4 : Further use traceback to identify where and when the error occurs----
 # Step 3 : fix the bug and run the code again----
-# Step 4 : produce a dot chart
+# Step 4 : produce a plot
 
 
 library(pharmaverseadam)
@@ -96,7 +96,7 @@ chart_vs <- build_baseline_plot(
 # ----------------------------------------------------------------------------
 "debug_02_baseline_tableplot.R" = r"---(
 # step 1 : Run the code----
-# step 2 : if any error occurs use traceback and indentify where the and when error occurs----
+# step 2 : if any error occurs use traceback and identify where and when error occurs----
 # Step 3 : fix the bug and the run code if no errors check the output if it is as expected----
 # step 4 : if the output is not as expected user browser() function to see where the programming is not going as expected----
 # step 5 : Make necessary changes----
@@ -227,9 +227,9 @@ plot_top_events(data=adae,top_n=3)
 # ----------------------------------------------------------------------------
 "debug_04_ct_summarise.R" = r"---(
 # step 1 : Run the code----
-# step 2 : if any error occurs use traceback and indentify where the and when error occurs----
+# step 2 : if any error occurs use traceback and identify where and when error occurs----
 # Step 3 : fix the bug and the run code if no errors check the output if it is as expected----
-# step 4 : if  unable to identify error or fix the bug use breakpoints to inspect the dataset inside function
+# step 4 : if  unable to identify error or fix the bug use breakpoints to inspect the datasets inside function
 # step 5 : Make necessary changes----
 
 library(tidyr)

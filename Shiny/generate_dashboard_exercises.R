@@ -4,7 +4,8 @@
 #   workshop_exercises/
 # ==============================================================================
 
-out_dir <- "~/ISCR_workshop2027/shiny/dashboard_handson_exercises/"
+out_dir <- "~/dashboard_handson_exercises/"
+
 if (!dir.exists(out_dir)) {
   dir.create(out_dir, recursive = TRUE)
 }
@@ -20,7 +21,7 @@ files <- list(
 library(shiny)
 library(shinydashboard)
 
-source("~/ISCR_SZIH/functions.R")
+source("~/ISCR_workshop_2027/Shiny/functions.R")
 
 # getNamespaceExports("shinydashboard") -----
 
@@ -50,7 +51,7 @@ library(shinydashboard)
 library(dplyr)
 library(pharmaverseadam)
 
-source("~/ISCR_SZIH/functions.R")
+source("~/ISCR_workshop_2027/Shiny/functions.R")
 
 adsl <- pharmaverseadam::adsl
 adae <- pharmaverseadam::adae |> mutate(ACTARM = as.factor(ACTARM))
@@ -105,7 +106,7 @@ library(dplyr)
 library(ggplot2)
 library(pharmaverseadam)
 
-source("~/ISCR_SZIH/functions.R")
+source("~/ISCR_workshop_2027/Shiny/functions.R")
 adsl <- pharmaverseadam::adsl
 adae <- pharmaverseadam::adae |> mutate(ACTARM = as.factor(ACTARM))
 
@@ -165,7 +166,7 @@ library(ggplot2)
 library(gt)
 library(pharmaverseadam)
 
-source("~/ISCR_SZIH/functions.R")
+source("~/ISCR_workshop_2027/Shiny/functions.R")
 adsl <- pharmaverseadam::adsl
 adae <- pharmaverseadam::adae |> mutate(ACTARM = as.factor(ACTARM))
 advs <- pharmaverseadam::advs
@@ -230,7 +231,7 @@ library(ggplot2)
 library(gt)
 library(pharmaverseadam)
 
-source("~/ISCR_SZIH/functions.R")
+source("~/ISCR_workshop_2027/Shiny/functions.R")
 adsl <- pharmaverseadam::adsl
 adae <- pharmaverseadam::adae |> mutate(ACTARM = as.factor(ACTARM))
 advs <- pharmaverseadam::advs
@@ -305,7 +306,7 @@ library(ggplot2)
 library(gt)
 library(pharmaverseadam)
 
-source("~/ISCR_SZIH/functions.R")
+source("~/ISCR_workshop_2027/Shiny/functions.R")
 adsl <- pharmaverseadam::adsl
 adae <- pharmaverseadam::adae |> mutate(ACTARM = as.factor(ACTARM))
 advs <- pharmaverseadam::advs
@@ -382,7 +383,7 @@ library(ggplot2)
 library(gt)
 library(pharmaverseadam)
 
-source("~/ISCR_SZIH/functions.R")
+source("~/ISCR_workshop_2027/Shiny/functions.R")
 adsl <- pharmaverseadam::adsl
 adae <- pharmaverseadam::adae |> mutate(ACTARM = as.factor(ACTARM))
 advs <- pharmaverseadam::advs
@@ -459,7 +460,7 @@ library(gt)
 library(plotly)
 library(pharmaverseadam)
 
-source("~/ISCR_SZIH/functions.R")
+source("~/ISCR_workshop_2027/Shiny/functions.R")
 adsl <- pharmaverseadam::adsl
 adae <- pharmaverseadam::adae |> mutate(ACTARM = as.factor(ACTARM))
 advs <- pharmaverseadam::advs
@@ -542,7 +543,7 @@ library(gt)
 library(plotly)
 library(pharmaverseadam)
 
-source("~/ISCR_SZIH/functions.R")
+source("~/ISCR_workshop_2027/Shiny/functions.R")
 adsl <- pharmaverseadam::adsl
 adae <- pharmaverseadam::adae |> mutate(ACTARM = as.factor(ACTARM))
 advs <- pharmaverseadam::advs
@@ -635,7 +636,7 @@ library(plotly)
 library(rlang)
 library(pharmaverseadam)
 
-source("~/ISCR_SZIH/functions.R")
+source("~/ISCR_workshop_2027/Shiny/functions.R")
 adsl <- pharmaverseadam::adsl
 adae <- pharmaverseadam::adae |> mutate(ACTARM = as.factor(ACTARM))
 advs <- pharmaverseadam::advs
@@ -743,7 +744,7 @@ library(plotly)
 library(rlang)
 library(pharmaverseadam)
 
-source("~/ISCR_SZIH/functions.R")
+source("~/ISCR_workshop_2027/Shiny/functions.R")
 adsl <- pharmaverseadam::adsl
 adae <- pharmaverseadam::adae |> mutate(ACTARM = as.factor(ACTARM))
 advs <- pharmaverseadam::advs
