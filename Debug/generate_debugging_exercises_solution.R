@@ -36,7 +36,7 @@ build_baseline_plot <- function(data, parameter, output_name = NULL,
   
   rows <- select_baseline(data, code = parameter)
   
-  output_dir <- path.expand("~/ISCR_SZIH/")
+  output_dir <- path.expand("~/debugging_handson_exercises")
   if (!dir.exists(output_dir)) {
     dir.create(output_dir, recursive = TRUE)
   }
