@@ -3,7 +3,7 @@
 # Creates 6 standalone debugging exercise scripts in ~/ISCR_SZIH/debugging
 # ==============================================================================
 
-output_dir <- path.expand("~/ISCR_SZIH/debugging_handson_exercises")
+output_dir <- path.expand("~/ISCR_workshop2027/debug/debugging_handson_exercises")
 if (!dir.exists(output_dir)) {
   dir.create(output_dir, recursive = TRUE)
 }
