@@ -4,7 +4,7 @@
 #   workshop_exercises/
 # ==============================================================================
 
-out_dir <- "~/ISCR_SZIH/dashboard_handson_exercises/"
+out_dir <- "~/ISCR_workshop2027/shiny/dashboard_handson_exercises/"
 if (!dir.exists(out_dir)) {
   dir.create(out_dir, recursive = TRUE)
 }
